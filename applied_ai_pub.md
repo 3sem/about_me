@@ -10,3 +10,6 @@
 3. Tadevosyan G., Serpiva V., Fedoseev A., Khan R. A., Aschu D., Batool F., Efanov N., Mikhaylov A., Tsetserukou D. AttentionSwarm: Reinforcement Learning with Attention Control Barrier Function for Crazyflie Drones in Dynamic Environments. (IEEE International Conference on Robotics and Biomimetics, ROBIO 2025).
 4. П. Г. Коноплев и др. Стабилизация полета модели бионического микроБПЛА с дискретным управлением посредством адаптивного нелинейного контроллера // Международная научная конференция по результатам работы научной школы «Механико-бионические основы разработки почвообрабатывающих машин» АТА КФУ им. Вернадского, г. Симферополь, 12-14 мар. 2026.
 5. П. Г. Коноплев и др. XXVIII конференция молодых ученых с международным участием "Навигация и управление движением", г. Санкт-Петербург, 17-20 мар. 2026
+
+РИД:
+1. RU	2026697954 Михайлов Артём Анатольевич (RU), Ефанов Николай Николаевич (RU), Коноплёв Павел Геннадиевич (RU) “RL-MIRAGE” – RL агент поиска информации по графам знаний, направляемый обратной связью от LLM (Зарег. 01.12.2026) https://new.fips.ru/registers-doc-view/fips_servlet?DB=EVM&DocNumber=2026697954&TypeFile=html
